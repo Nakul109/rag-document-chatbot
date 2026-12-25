@@ -1,0 +1,51 @@
+question,file,page
+What are the key features of e-commerce?,Cybersecurity_Answers_Detailed_Pagewise.pdf,1
+What is the difference between B2B and C2C e-commerce?,Cybersecurity_Answers_Detailed_Pagewise.pdf,1
+What are the security requirements for online transactions?,Cybersecurity_Answers_Detailed_Pagewise.pdf,2
+How does tokenization protect card details during payment?,Cybersecurity_Answers_Detailed_Pagewise.pdf,2
+How can SQL injection and XSS be prevented?,Cybersecurity_Answers_Detailed_Pagewise.pdf,3
+What is a Magecart skimming attack?,Cybersecurity_Answers_Detailed_Pagewise.pdf,3
+What is the role of the acquirer bank in digital payments?,Cybersecurity_Answers_Detailed_Pagewise.pdf,4
+Who are the stakeholders in the digital payment ecosystem?,Cybersecurity_Answers_Detailed_Pagewise.pdf,4
+What are the steps to make a UPI payment?,Cybersecurity_Answers_Detailed_Pagewise.pdf,5
+What should a user do after a UPI fraud?,Cybersecurity_Answers_Detailed_Pagewise.pdf,5
+How does USSD payment work without internet?,Cybersecurity_Answers_Detailed_Pagewise.pdf,6
+What are the limitations of mobile e-wallets?,Cybersecurity_Answers_Detailed_Pagewise.pdf,6
+What are five best practices to secure endpoint devices?,Cybersecurity_Answers_Detailed_Pagewise.pdf,7
+What are the essential components of a strong password policy?,Cybersecurity_Answers_Detailed_Pagewise.pdf,8
+Why is multi-factor authentication important?,Cybersecurity_Answers_Detailed_Pagewise.pdf,8
+What is the 3-2-1 backup rule?,Cybersecurity_Answers_Detailed_Pagewise.pdf,9
+What is the difference between incremental and differential backup?,Cybersecurity_Answers_Detailed_Pagewise.pdf,9
+How do you configure a host firewall?,Cybersecurity_Answers_Detailed_Pagewise.pdf,10
+What are the antivirus detection methods?,Cybersecurity_Answers_Detailed_Pagewise.pdf,10
+How can a home Wi-Fi network be secured?,Cybersecurity_Answers_Detailed_Pagewise.pdf,11
+What is the principle of least privilege in user permissions?,Cybersecurity_Answers_Detailed_Pagewise.pdf,11
+Which Nvidia driver versions have the idle SSD write bug?,Nvidia_SSD_Write_Bug_Rollback_Guide.pdf,1
+How do I check in Resource Monitor if my PC has the SSD write bug?,Nvidia_SSD_Write_Bug_Rollback_Guide.pdf,2
+How much data did users report being written per hour by the Nvidia bug?,Nvidia_SSD_Write_Bug_Rollback_Guide.pdf,3
+How do I roll back the driver using the Nvidia installer?,Nvidia_SSD_Write_Bug_Rollback_Guide.pdf,4
+How do I remove the Nvidia driver using DDU in Safe Mode?,Nvidia_SSD_Write_Bug_Rollback_Guide.pdf,5
+How can I stop Windows Update from installing drivers?,Nvidia_SSD_Write_Bug_Rollback_Guide.pdf,6
+What problem can RTX 50 cards face after rolling back to 621.01?,Nvidia_SSD_Write_Bug_Rollback_Guide.pdf,7
+Which companies does the 60 day placement roadmap prepare for?,60-Day-Placement-Roadmap.pdf,1
+What should I do in the first three hours of placement preparation?,60-Day-Placement-Roadmap.pdf,1
+What should be practised from day 21 to day 30?,60-Day-Placement-Roadmap.pdf,2
+Which data structure topics are covered from day 31 to 45?,60-Day-Placement-Roadmap.pdf,2
+Which official sample PDFs are available for Infosys HackWithInfy?,60-Day-Placement-Roadmap.pdf,3
+How should I time a TCS NQT mock test?,60-Day-Placement-Roadmap.pdf,4
+Which free practice sites are suggested for SQL and aptitude?,60-Day-Placement-Roadmap.pdf,4
+When does BE Semester II start for the academic year 2026-27?,Notice- BE Commencement of Second Semester 26-27.pdf,1
+What attendance is required for theory and practical sessions?,Notice- BE Commencement of Second Semester 26-27.pdf,1
+On which days is the college uniform compulsory?,Notice- BE Commencement of Second Semester 26-27.pdf,1
+On what date is the Information Retrieval in AI exam for AIML?,BE_2019_PAT_ENDSEM_TIMETABLE_.pdf,20
+When is the Cloud Computing paper for BE AIML?,BE_2019_PAT_ENDSEM_TIMETABLE_.pdf,20
+On what date is the Deep Learning for AI exam for AIML?,BE_2019_PAT_ENDSEM_TIMETABLE_.pdf,20
+When is the Natural Language Processing paper for AIML semester 8?,BE_2019_PAT_ENDSEM_TIMETABLE_.pdf,20
+What are the Elective VI options for BE AIML?,BE_2019_PAT_ENDSEM_TIMETABLE_.pdf,20
+Which exam question asks how Dall-E works?,EndsemPapers-OCR-Copyable.pdf,25
+Which exam question asks to write a note on IMAGEN?,EndsemPapers-OCR-Copyable.pdf,21
+Which Information Retrieval paper asks to write a note on the Swets model?,EndsemPapers-OCR-Copyable.pdf,1
+Which cloud computing question asks about EMC technologies and Amazon EC2 services?,EndsemPapers-OCR-Copyable.pdf,9
+Which MLOps paper asks about model retraining and model versioning?,EndsemPapers-OCR-Copyable.pdf,41
+Which question asks to differentiate Cardano and Ripple with Proof of Activity?,EndsemPapers-OCR-Copyable.pdf,29
+Which DevOps in Machine Learning question asks to define continuous monitoring?,EndsemPapers-OCR-Copyable.pdf,38

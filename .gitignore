@@ -1,0 +1,6 @@
+venv/
+venv312/
+Data/
+__pycache__/
+cache.pkl
+results.csv
