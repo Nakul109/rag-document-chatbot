@@ -20,6 +20,14 @@ Tested on 50 questions over 6 PDFs (98 pages). The questions were AI-generated f
 | Correct page in the top 4 chunks | 49 of 50 (98%) |
 | Average time per question | 3.97 seconds |
 
+## Screenshots
+
+![Screenshot 1](screenshot1.png)
+
+![Screenshot 2](screenshot2.png)
+
+![Screenshot 3](screenshot3.png)
+
 ## Run it
 
 ```
